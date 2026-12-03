@@ -1,13 +1,12 @@
 {
   "version": "ioe-database-v7.1",
-  "exportedAt": "2026-11-06T06:57:00.717Z",
+  "exportedAt": "2026-12-03T02:59:37.404Z",
   "categories": [
     "Adrenal",
     "Balloon Occlusion",
     "Bone",
     "Bone / Musculoskeletal",
     "Bone / Osteoid Osteoma",
-    "Carbon",
     "Case Report",
     "Cervical Cancer",
     "cHCC-CCA",
@@ -110,6 +109,7 @@
     "PACE",
     "PAE",
     "Pain Palliation",
+    "Partial Nephrectomy",
     "Particle Number",
     "Pharmacokinetics",
     "Post-Mortem Considerations",
@@ -122,9 +122,9 @@
     "Resection / Downstaging and Bridging",
     "Resection / Lobectomy",
     "Resection / Transplantation",
-    "Resin",
     "RPM",
     "Safety",
+    "Safety / Y90 Leaching",
     "Sarcoma",
     "SBRT",
     "Simplicity",
@@ -136,9 +136,16 @@
     "Technique / Cryoprotection",
     "Technique / Image Guidance",
     "Technique / Radiation Segmentectomy",
-    "TN Ratio"
+    "TN Ratio",
+    "Y90 Carbon",
+    "Y90 Resin"
   ],
-  "customProducts": [],
+  "customProducts": [
+    {
+      "code": "custom-mwjzofqz-faefqx",
+      "label": "HAI"
+    }
+  ],
   "hiddenProducts": [],
   "pdfFolderUrl": "https://bostonscientific-my.sharepoint.com/:f:/r/personal/cindy_cheng_bsci_com/Documents/Documents/Therasphere/paper?csf=1&web=1&e=rNVSPM",
   "journalImpactFactors": {},
@@ -222,7 +229,7 @@
         "PVT",
         "Safety",
         "Immunotherapy",
-        "Resin"
+        "Y90 Resin"
       ],
       "pdfFileName": "2026 Wang Efficacy and safety of Y90 radioembolization combined with targeted therapy and immunotherapy in patients with unresectable HCC.pdf",
       "fullTextNote": "",
@@ -248,14 +255,14 @@
       "abstract": "",
       "findings": "Resin no-LSF workflow paper for ICC: supports feasibility of streamlined radioembolization without lung shunt measurement in carefully selected patients using institutional eligibility criteria.",
       "categories": [
-        "Resin",
+        "Y90 Resin",
         "Lung Shunt"
       ],
       "pdfFileName": "2026 Lee Feasibility of Radioembolization With Y90 Resin Microspheres Without LSF Measurement for ICC.pdf",
       "fullTextNote": "",
       "reviewStatus": "AI Draft",
       "fullTextStatus": "auto",
-      "primaryCategory": "Resin",
+      "primaryCategory": "Y90 Resin",
       "journalImpactFactor": null,
       "journalImpactFactorYear": ""
     },
@@ -275,13 +282,13 @@
       "abstract": "",
       "findings": "Y90 trial activity has expanded but remains dominated by small, early-phase, single-center studies with uneven geography and limited publication of results.",
       "categories": [
-        "Resin"
+        "Y90 Resin"
       ],
       "pdfFileName": "2026 Ni Global landscape of y90 clinical trials a systematic registry based analysis.pdf",
       "fullTextNote": "",
       "reviewStatus": "AI Draft",
       "fullTextStatus": "auto",
-      "primaryCategory": "Resin",
+      "primaryCategory": "Y90 Resin",
       "journalImpactFactor": 2.1,
       "journalImpactFactorYear": 2025
     },
@@ -358,14 +365,14 @@
       "abstract": "",
       "findings": "Meta-analysis supports TARE as an effective and generally tolerable option in advanced HCC, with survival and safety benefits versus conventional/systemic controls.",
       "categories": [
-        "Resin",
+        "Y90 Resin",
         "Safety"
       ],
       "pdfFileName": "2026 Lin Meta analysis of efficacy and safety of Yttrium90 radioembolization in the treatment of advanced HCC.pdf",
       "fullTextNote": "",
       "reviewStatus": "AI Draft",
       "fullTextStatus": "auto",
-      "primaryCategory": "Resin",
+      "primaryCategory": "Y90 Resin",
       "journalImpactFactor": 2.5,
       "journalImpactFactorYear": 2025
     },
@@ -385,7 +392,7 @@
       "abstract": "",
       "findings": "Baseline treatment history and inflammatory status appear to influence post-TARE response/PFS; findings do not prove superiority of a specific sequence.",
       "categories": [
-        "Resin",
+        "Y90 Resin",
         "HCC",
         "Combination Therapy",
         "Immunotherapy",
@@ -395,7 +402,7 @@
       "fullTextNote": "",
       "reviewStatus": "AI Draft",
       "fullTextStatus": "auto",
-      "primaryCategory": "Resin",
+      "primaryCategory": "Y90 Resin",
       "journalImpactFactor": null,
       "journalImpactFactorYear": ""
     },
@@ -445,7 +452,7 @@
       "abstract": "",
       "findings": "• In this study, microspheres (PAMS) were prepared by crosslinking polyacrylic acid hydrochloride and para aminophenol with epichlorohydrin.\n• Subsequently, we grafted a large amount of iodine onto the microspheres through reaction with NaI, significantly increasing their density.\n• This process led to the development of a cationic visual cationic quaternary ammonium salt based drug-eluting microsphere (PAIMS) capable of loading 131I and radiation protective agent amifostine.\n• This type of microsphere not only provides sustained radiation therapy to damage the tumor after TARE treatment, but also continuously releases amifostine locally within the tumor to neutralize ROS in normal liver tissue, thereby protecting the liver without compromising the efficacy of TARE treatment.\n• In vitro evaluation confirmed that PAIMS has good spherical and mechanical properties, meeting the performance standards required for embolic microspheres.",
       "categories": [
-        "Resin",
+        "Y90 Resin",
         "Dosimetry",
         "HCC",
         "Safety"
@@ -454,7 +461,7 @@
       "fullTextNote": "",
       "reviewStatus": "AI Draft",
       "fullTextStatus": "auto",
-      "primaryCategory": "Resin",
+      "primaryCategory": "Y90 Resin",
       "journalImpactFactor": null,
       "journalImpactFactorYear": ""
     },
@@ -474,7 +481,7 @@
       "abstract": "",
       "findings": "Pre-SIRT FAPI-avid tumor burden and post-SIRT voxel-based tumor absorbed dose may help predict response and PFS after Y90 resin SIRT.",
       "categories": [
-        "Resin",
+        "Y90 Resin",
         "HCC",
         "Dosimetry"
       ],
@@ -482,7 +489,7 @@
       "fullTextNote": "",
       "reviewStatus": "AI Draft",
       "fullTextStatus": "auto",
-      "primaryCategory": "Resin",
+      "primaryCategory": "Y90 Resin",
       "journalImpactFactor": 7.6,
       "journalImpactFactorYear": 2025
     },
@@ -530,7 +537,7 @@
       "abstract": "",
       "findings": "Y90 TARE may function as an immune modulator, supporting rationale for combination strategies with immune checkpoint inhibitors while recognizing adaptive resistance mechanisms.",
       "categories": [
-        "Resin",
+        "Y90 Resin",
         "Combination Therapy",
         "Immunotherapy"
       ],
@@ -538,7 +545,7 @@
       "fullTextNote": "",
       "reviewStatus": "AI Draft",
       "fullTextStatus": "auto",
-      "primaryCategory": "Resin",
+      "primaryCategory": "Y90 Resin",
       "journalImpactFactor": 5.4,
       "journalImpactFactorYear": 2025
     },
@@ -558,7 +565,7 @@
       "abstract": "",
       "findings": "Sequential multimodal management may overcome high lung shunt contraindication and enable curative-intent Y90-SIRT plus resection in selected massive HCC cases.",
       "categories": [
-        "Resin",
+        "Y90 Resin",
         "Lung Shunt",
         "Resection"
       ],
@@ -566,7 +573,7 @@
       "fullTextNote": "",
       "reviewStatus": "AI Draft",
       "fullTextStatus": "auto",
-      "primaryCategory": "Resin",
+      "primaryCategory": "Y90 Resin",
       "journalImpactFactor": null,
       "journalImpactFactorYear": ""
     },
@@ -643,7 +650,7 @@
       "abstract": "",
       "findings": "Resin safety/dosimetry paper linking hepatic adverse events with baseline liver risk and treatment extent; useful for discussions on REILD risk, PVT, ALBI status, and nontumorous liver dose.",
       "categories": [
-        "Resin",
+        "Y90 Resin",
         "Complications",
         "Dosimetry",
         "PVT",
@@ -653,7 +660,7 @@
       "fullTextNote": "",
       "reviewStatus": "AI Draft",
       "fullTextStatus": "auto",
-      "primaryCategory": "Resin",
+      "primaryCategory": "Y90 Resin",
       "journalImpactFactor": null,
       "journalImpactFactorYear": ""
     },
@@ -673,7 +680,7 @@
       "abstract": "",
       "findings": "• The median overall survival (OS) was 15.8 months.\n• The PM had significantly better OS than the BSA model (27.8 vs.\n• The disease control rate in the seventh month was 40.9 % in PM and 31.1 % in BSA.\n• Subgroup analysis for each dosimetry model showed improved OS in patients who received tumor doses over 125Gy (p = 0.040 for PM; p = 0.037 for BSA).\n• CONC: lusion: Y-90 radioembolization using the PM and tumor volume are associated with OS in patients with intermediate to advanced HCC.",
       "categories": [
-        "Resin",
+        "Y90 Resin",
         "Dosimetry",
         "PVT",
         "HCC"
@@ -682,7 +689,7 @@
       "fullTextNote": "",
       "reviewStatus": "AI Draft",
       "fullTextStatus": "auto",
-      "primaryCategory": "Resin",
+      "primaryCategory": "Y90 Resin",
       "journalImpactFactor": null,
       "journalImpactFactorYear": ""
     },
@@ -821,7 +828,7 @@
       "abstract": "",
       "findings": "Important resin histopathology/dosimetry paper: pathologic necrosis correlated with post-treatment absorbed dose, supporting an ablative dose-response concept for HCC treated before surgery or transplant.",
       "categories": [
-        "Resin",
+        "Y90 Resin",
         "Resection",
         "Dosimetry"
       ],
@@ -829,7 +836,7 @@
       "fullTextNote": "",
       "reviewStatus": "AI Draft",
       "fullTextStatus": "auto",
-      "primaryCategory": "Resin",
+      "primaryCategory": "Y90 Resin",
       "journalImpactFactor": 7.6,
       "journalImpactFactorYear": 2025
     },
@@ -903,7 +910,7 @@
       "abstract": "",
       "findings": "Structured perioperative nursing, radiation protection, vital-sign/lab monitoring, and tiered complication management may support safe Y90 microsphere therapy workflows.",
       "categories": [
-        "Resin",
+        "Y90 Resin",
         "Complications",
         "Radiation Safety & Handling"
       ],
@@ -911,7 +918,7 @@
       "fullTextNote": "",
       "reviewStatus": "AI Draft",
       "fullTextStatus": "auto",
-      "primaryCategory": "Resin",
+      "primaryCategory": "Y90 Resin",
       "journalImpactFactor": 3.6,
       "journalImpactFactorYear": 2025
     },
@@ -1014,7 +1021,7 @@
       "abstract": "",
       "findings": "• ORR at 3 or 6 months was 56% (HCC) and 33% (mCRC).\n• Performance status was maintained or improved in most patients 6 months after SIRT.\n• SIRT may offer clinicians a targeted, single-use approach for HCC or mCRC palliative care or for tumor down-sizing or down-staging in Asia.\n• Controlled trials of SIRT using personalized dosimetry could further define a role for SIRT in these populations.",
       "categories": [
-        "Resin",
+        "Y90 Resin",
         "Resection",
         "Dosimetry",
         "HCC",
@@ -1024,7 +1031,7 @@
       "fullTextNote": "",
       "reviewStatus": "AI Draft",
       "fullTextStatus": "auto",
-      "primaryCategory": "Resin",
+      "primaryCategory": "Y90 Resin",
       "journalImpactFactor": null,
       "journalImpactFactorYear": ""
     },
@@ -1044,14 +1051,14 @@
       "abstract": "",
       "findings": "Bibliometric mapping identifies personalized dosimetry, SIRT-immunotherapy combinations, radiation segmentectomy, and novel radioactive agents as major emerging research directions.",
       "categories": [
-        "Resin",
+        "Y90 Resin",
         "Dosimetry"
       ],
       "pdfFileName": "2025 Liu Research trends of selective internal radiation therapy for liver cancer a bibliometric analysis.pdf",
       "fullTextNote": "",
       "reviewStatus": "AI Draft",
       "fullTextStatus": "auto",
-      "primaryCategory": "Resin",
+      "primaryCategory": "Y90 Resin",
       "journalImpactFactor": 3.6,
       "journalImpactFactorYear": 2025
     },
@@ -1071,7 +1078,7 @@
       "abstract": "",
       "findings": "Useful patient-selection review emphasizing mapping as a simulation step to optimize precision and minimize off-target risk.",
       "categories": [
-        "Resin",
+        "Y90 Resin",
         "Mapping",
         "Lung Shunt",
         "Dosimetry"
@@ -1080,7 +1087,7 @@
       "fullTextNote": "",
       "reviewStatus": "AI Draft",
       "fullTextStatus": "auto",
-      "primaryCategory": "Resin",
+      "primaryCategory": "Y90 Resin",
       "journalImpactFactor": null,
       "journalImpactFactorYear": ""
     },
@@ -1213,7 +1220,7 @@
       "abstract": "",
       "findings": "• Begg's test showed no significant evidence of publication bias.\n• The random-effects weighted average overall response rate (complete response [CR] and partial response [PR]) was 34% (range: 26%-44%, I²=86%).\n• The disease control rate (CR, PR, and stable disease [SD]) was 64% (range: 53%-75%, I²=91%).\n• The rate of grade 3-5 adverse events was 20% (range: 7%-36%, I²=9%).\n• This meta-analysis confirms that Yttrium-90 radioembolization is an effective treatment option for patients with liver metastases, demonstrating a high disease control rate with a relatively low incidence of severe adverse reactions.",
       "categories": [
-        "Resin",
+        "Y90 Resin",
         "Metastases",
         "Dosimetry",
         "Safety"
@@ -1222,7 +1229,7 @@
       "fullTextNote": "",
       "reviewStatus": "AI Draft",
       "fullTextStatus": "auto",
-      "primaryCategory": "Resin",
+      "primaryCategory": "Y90 Resin",
       "journalImpactFactor": null,
       "journalImpactFactorYear": ""
     },
@@ -1298,7 +1305,7 @@
       "abstract": "",
       "findings": "Review highlights Y90 as a targeted treatment with favorable local control, manageable safety, dosimetry-dependent efficacy, and potential value in combinations with systemic therapy.",
       "categories": [
-        "Resin",
+        "Y90 Resin",
         "Dosimetry",
         "Comparative",
         "Combination Therapy"
@@ -1307,7 +1314,7 @@
       "fullTextNote": "",
       "reviewStatus": "AI Draft",
       "fullTextStatus": "auto",
-      "primaryCategory": "Resin",
+      "primaryCategory": "Y90 Resin",
       "journalImpactFactor": null,
       "journalImpactFactorYear": ""
     },
@@ -1358,7 +1365,7 @@
         "HCC",
         "Safety",
         "Comparative",
-        "Resin",
+        "Y90 Resin",
         "Dosimetry"
       ],
       "pdfFileName": "2024 Jiang Applications of Yttrium90 in Hepatocellular Carcinoma.pdf",
@@ -1472,7 +1479,7 @@
       "abstract": "",
       "findings": "• Purpose To evaluate the efficacy and safety of RS treatment of HCC with 90Y resin microspheres using a single-compartment MIRD model and correlate posttreatment dose with outcomes.\n• Materials and Methods This retrospective single-center study included adult patients with HCC who underwent RS with 90Y resin microspheres between July 2014 and December 2022.\n• Per-lesion and overall response rates (ie, complete response [CR], objective response, disease control, and duration of response) were assessed at imaging using the Modified Response Evaluation Criteria in Solid Tumors, and overall survival (OS) was assessed using Kaplan-Meier analysis.\n• Results Among 67 patients (median age, 69 years [IQR, 63-78 years]; 54 male patients) with HCC, median tumor absorbed dose was 232 Gy (IQR, 163-405 Gy).\n• At 6 months (n = 46), per-lesion rates of objective response and disease control were both 94%, and per-patient rates were both 78%.",
       "categories": [
-        "Resin",
+        "Y90 Resin",
         "Dosimetry",
         "HCC",
         "Safety",
@@ -1482,7 +1489,7 @@
       "fullTextNote": "",
       "reviewStatus": "AI Draft",
       "fullTextStatus": "auto",
-      "primaryCategory": "Resin",
+      "primaryCategory": "Y90 Resin",
       "journalImpactFactor": null,
       "journalImpactFactorYear": ""
     },
@@ -1674,7 +1681,7 @@
       "abstract": "",
       "findings": "• ORR was 55.41% (HCC) and 33.33% (mCRC).\n• Of 58 HCC patients with 6-month post-SIRT data, 13.79% (n = 8) had resection, transplantation, transarterial chemoembolization, or radiofrequency ablation as the result of down-staging or down-sizing of their lesions.\n• Median OS was 24.07 (HCC) and 12.66 (mCRC) months.\n• Safety and efficacy outcomes with the routine use of SIRT with 90Y resin microspheres in Taiwan are consistent with published data.",
       "categories": [
-        "Resin",
+        "Y90 Resin",
         "PVT",
         "Dosimetry",
         "HCC",
@@ -1684,7 +1691,7 @@
       "fullTextNote": "",
       "reviewStatus": "AI Draft",
       "fullTextStatus": "auto",
-      "primaryCategory": "Resin",
+      "primaryCategory": "Y90 Resin",
       "journalImpactFactor": null,
       "journalImpactFactorYear": ""
     },
@@ -1732,7 +1739,7 @@
       "abstract": "",
       "findings": "• The median follow-up period was 148 days (interquartile range [IQR], 92-273 days).\n• The median ADT of OR was 141.9 Gy (IQR, 89.4-215.8 Gy) compared with the median ADT of NR treatments of 70.8 Gy (IQR, 42.0-135.3 Gy; P <.001).\n• Only ADT was predictive of response (hazard ratio = 2.79 [95% confidence interval {CI}: 1.44-5.40]; P =.003).\n• At 6 months, an ADT of 157 Gy predicted 90.0% (95% CI: 41.3%-98.3%) probability of OR.\n• At 1 year, an ADT of 157 Gy predicted 91.6% (95% CI: 78.3%-100%) probability of progression-free survival.",
       "categories": [
-        "Resin",
+        "Y90 Resin",
         "Dosimetry",
         "MAA",
         "HCC"
@@ -1741,7 +1748,7 @@
       "fullTextNote": "",
       "reviewStatus": "AI Draft",
       "fullTextStatus": "auto",
-      "primaryCategory": "Resin",
+      "primaryCategory": "Y90 Resin",
       "journalImpactFactor": 3.1,
       "journalImpactFactorYear": 2025
     },
@@ -2082,7 +2089,7 @@
         "Comparative",
         "Dosimetry",
         "Glass vs Resin",
-        "Resin"
+        "Y90 Resin"
       ],
       "pdfFileName": "",
       "fullTextNote": "",
@@ -2256,7 +2263,7 @@
         "Immunotherapy",
         "HCC",
         "Combination Therapy",
-        "Resin"
+        "Y90 Resin"
       ],
       "pdfFileName": "2023 Kaya N resin Y90 followed by nivolumab.pdf",
       "fullTextNote": "",
@@ -2621,7 +2628,7 @@
       "abstract": "",
       "findings": "• The experts acknowledged a general lack of evidence relating to use of SIRT in Asia and identified as an unmet need the lack of phase 3 randomized trials comparing clinical outcomes and survival following SIRT versus other therapies for HCC.\n• Through an iterative process, the expert group explored areas of clinical relevance and generated 31 guidance statements and a patient management algorithm that achieved consensus.\n• These recommendations aim to support clinicians in their decision-making and to help them identify and treat patients with HCC using SIRT in Asia.\n• The recommendations also highlight areas in which further clinical trials are needed to define the role of SIRT in management of HCC among Asian populations.",
       "categories": [
-        "Resin",
+        "Y90 Resin",
         "Guidelines",
         "HCC",
         "Dosimetry"
@@ -2630,7 +2637,7 @@
       "fullTextNote": "",
       "reviewStatus": "AI Draft",
       "fullTextStatus": "auto",
-      "primaryCategory": "Resin",
+      "primaryCategory": "Y90 Resin",
       "journalImpactFactor": null,
       "journalImpactFactorYear": ""
     },
@@ -2742,7 +2749,7 @@
         "Dosimetry",
         "Safety",
         "Mapping / Failed Evaluation",
-        "Resin"
+        "Y90 Resin"
       ],
       "pdfFileName": "2021 Weber EANM procedure guideline for#U00a0the#U00a0treatment of#U00a0liver cancer and#U00a0liver metastases.pdf",
       "fullTextNote": "",
@@ -3112,7 +3119,7 @@
         "Dosimetry",
         "Safety",
         "Mapping / Failed Evaluation",
-        "Resin"
+        "Y90 Resin"
       ],
       "pdfFileName": "metastases/ICC/2022 Schatka Y90 in ICC Patients Outcome Assessment Applying a Prognostic Score.pdf",
       "fullTextNote": "",
@@ -3139,7 +3146,7 @@
       "categories": [
         "Complications",
         "Dosimetry",
-        "Resin"
+        "Y90 Resin"
       ],
       "reviewStatus": "AI Draft",
       "primaryCategory": "Complications",
@@ -3253,7 +3260,7 @@
       "categories": [
         "Metastases / Intrahepatic Cholangiocarcinoma (ICC)",
         "Dosimetry",
-        "Resin"
+        "Y90 Resin"
       ],
       "pdfFileName": "Simplicity/Depalo 2021 ICC dosimetry y90 resin.pdf",
       "fullTextNote": "",
@@ -3513,7 +3520,7 @@
         "Dosimetry",
         "Safety",
         "Mapping / Failed Evaluation",
-        "Resin",
+        "Y90 Resin",
         "Chemotherapy"
       ],
       "pdfFileName": "metastases/Breast cancer/2021 Barakat Transarterial Yttrium-90 Glass Microsphere Radioembolization of Chemotherapy-Refractory Breast Cancer Liver Metastases.pdf",
@@ -3828,7 +3835,7 @@
         "Metastases / Metastatic Colorectal Cancer (mCRC)",
         "Dosimetry",
         "Safety",
-        "Resin"
+        "Y90 Resin"
       ],
       "pdfFileName": "metastases/mCRC/2020 Levillain predictive MAA assessment for mCRC.pdf",
       "fullTextNote": "",
@@ -4372,7 +4379,7 @@
         "Dosimetry",
         "HCC",
         "Safety",
-        "Resin"
+        "Y90 Resin"
       ],
       "pdfFileName": "Radiation segmentectomy/2019 Zhongzhi Radiation segmentectomy for hepatic malignancies Indications, devices,.pdf",
       "fullTextNote": "",
@@ -4738,7 +4745,7 @@
         "HCC",
         "Safety",
         "Mapping / Failed Evaluation",
-        "Resin"
+        "Y90 Resin"
       ],
       "pdfFileName": "metastases/Breast cancer/2018 Lyon Long term radiological and histological outcomes following selective internal radiation therapy to liver metastases from brea.pdf",
       "fullTextNote": "",
@@ -4846,7 +4853,7 @@
       "abstract": "",
       "findings": "Important resin microsphere comparator trial: SIRT did not improve OS versus sorafenib in APAC HCC, but showed a more favorable safety profile and remains useful for positioning differences between survival endpoint and tolerability.",
       "categories": [
-        "Resin",
+        "Y90 Resin",
         "Comparative",
         "Chemotherapy",
         "PVT"
@@ -4855,7 +4862,7 @@
       "fullTextNote": "",
       "reviewStatus": "AI Draft",
       "fullTextStatus": "auto",
-      "primaryCategory": "Resin",
+      "primaryCategory": "Y90 Resin",
       "journalImpactFactor": null,
       "journalImpactFactorYear": ""
     },
@@ -4878,7 +4885,7 @@
         "Metastases / Metastatic Colorectal Cancer (mCRC)",
         "Dosimetry",
         "Safety",
-        "Resin"
+        "Y90 Resin"
       ],
       "pdfFileName": "metastases/mCRC/2018 Piasecki The Predictive Value of SPECT CT  colorectal liver metastases response after 90Y.pdf",
       "fullTextNote": "",
@@ -4935,7 +4942,7 @@
       "categories": [
         "Metastases / Metastatic Colorectal Cancer (mCRC)",
         "Dosimetry",
-        "Resin"
+        "Y90 Resin"
       ],
       "pdfFileName": "metastases/mCRC/2018 JVIR Weiner Predictors of survival after Y90 RE in mCRC.pdf",
       "fullTextNote": "",
@@ -4994,7 +5001,7 @@
         "Complications",
         "Dosimetry",
         "Safety",
-        "Resin"
+        "Y90 Resin"
       ],
       "pdfFileName": "metastases/NET/2018 Tomozawa Y90 Resin toxicity in neuroendocrine liver mets.pdf",
       "fullTextNote": "",
@@ -5281,7 +5288,7 @@
         "Chemotherapy",
         "Dosimetry",
         "Safety",
-        "Resin"
+        "Y90 Resin"
       ],
       "pdfFileName": "metastases/mCRC/2017 Wasan First line selective internal radiotherapy plus chemotherapy versus chemotherapy alone in patients with liver metastases from colorect.pdf",
       "fullTextNote": "",
@@ -5428,7 +5435,7 @@
       "categories": [
         "Metastases / Metastatic Colorectal Cancer (mCRC)",
         "Safety",
-        "Resin"
+        "Y90 Resin"
       ],
       "pdfFileName": "metastases/mCRC/2017 Boas Radioembolization of Colorectal Liver Metastases Indications Technique and Outcomes.pdf",
       "fullTextNote": "",
@@ -5457,7 +5464,7 @@
         "Metastases / Metastatic Colorectal Cancer (mCRC)",
         "Dosimetry",
         "Safety",
-        "Resin"
+        "Y90 Resin"
       ],
       "pdfFileName": "metastases/mCRC/2017 Aranda Recommendations for SIR-Spheres Y-90 resin microspheres in chemotherapy-refractorymCRC.pdf",
       "fullTextNote": "",
@@ -5515,7 +5522,7 @@
       "categories": [
         "Metastases / Metastatic Colorectal Cancer (mCRC)",
         "Chemotherapy",
-        "Resin",
+        "Y90 Resin",
         "Dosimetry",
         "Safety"
       ],
@@ -5629,7 +5636,7 @@
         "Metastases / Uveal Melanoma",
         "Dosimetry",
         "Safety",
-        "Resin"
+        "Y90 Resin"
       ],
       "pdfFileName": "metastases/Prostate cancer/2017 Bunck Successful Yttrium-90 Microsphere Radioembolization for Hepatic Metastases of Prostate Cancer.pdf",
       "fullTextNote": "",
@@ -5658,7 +5665,7 @@
         "Metastases / Metastatic Colorectal Cancer (mCRC)",
         "Dosimetry",
         "Safety",
-        "Resin"
+        "Y90 Resin"
       ],
       "pdfFileName": "metastases/mCRC/2017 Ones The effect of selective internal radiation therapy with yttrium-90 resin microspheres on lung carbon monoxide diffusion.pdf",
       "fullTextNote": "",
@@ -5715,7 +5722,7 @@
       "categories": [
         "Metastases / Neuroendocrine Tumors (NETs)",
         "Dosimetry",
-        "Resin"
+        "Y90 Resin"
       ],
       "pdfFileName": "metastases/NET/2017 Chansanti Tumor Dose Response in Yttrium90 Resin Microsphere Embolization for Neuroendocrine Liver Metastases  A Tumor Specific.pdf",
       "fullTextNote": "",
@@ -5745,7 +5752,7 @@
         "Dosimetry",
         "HCC",
         "Safety",
-        "Resin"
+        "Y90 Resin"
       ],
       "pdfFileName": "metastases/mCRC/2017 Kennedy Updated survival outcomes and analysis of long-term survivors from the MORE study on safety and efficacy mCRC.pdf",
       "fullTextNote": "",
@@ -5860,7 +5867,7 @@
       "categories": [
         "Metastases / Metastatic Colorectal Cancer (mCRC)",
         "Dosimetry",
-        "Resin"
+        "Y90 Resin"
       ],
       "pdfFileName": "metastases/mCRC/2016 van den Hoven Insights into the Dose-Response Relationship of Radioembolization with Resin 90Y Microspheres A Prospectiv.pdf",
       "fullTextNote": "",
@@ -5890,7 +5897,7 @@
         "Chemotherapy",
         "Dosimetry",
         "Safety",
-        "Resin"
+        "Y90 Resin"
       ],
       "pdfFileName": "metastases/mCRC/2016 van Hazel SIRFLOX Randomized Phase III Trial Comparing First-Line mFOLFOX6 Versus mFOLFOX6  Plus.pdf",
       "fullTextNote": "",
@@ -6296,7 +6303,7 @@
         "Metastases / Uveal Melanoma",
         "Dosimetry",
         "Safety",
-        "Resin"
+        "Y90 Resin"
       ],
       "pdfFileName": "metastases/Uveal Melanoma/2015 Schelhorn Radaioebolization as salvage for hepatic uveal melanoma mets.pdf",
       "fullTextNote": "",
@@ -7150,7 +7157,7 @@
       "categories": [
         "Metastases / Metastatic Colorectal Cancer (mCRC)",
         "Dosimetry",
-        "Resin",
+        "Y90 Resin",
         "Comparative"
       ],
       "pdfFileName": "metastases/mCRC/2010 Hendlisz RCT 5FU plus Y90 vs 5FU alone 46 patients.pdf",
@@ -7434,7 +7441,7 @@
         "Chemotherapy",
         "Dosimetry",
         "Safety",
-        "Resin"
+        "Y90 Resin"
       ],
       "pdfFileName": "metastases/mCRC/2004 Van Hazel Randomised phase 2 trial of SIRSpheres plus fluorouracil leucovorin chemotherapy versus fluorouracil leucovo.pdf",
       "fullTextNote": "",
@@ -7492,7 +7499,7 @@
         "Chemotherapy",
         "Dosimetry",
         "Safety",
-        "Resin"
+        "Y90 Resin"
       ],
       "pdfFileName": "metastases/mCRC/2001 Gray Randomised trial of SIR-Spheres plus chemotherapy vs. chemotherapy alone for treating patients with liver metastas.pdf",
       "fullTextNote": "",
@@ -7658,13 +7665,13 @@
       "abstract": "",
       "findings": "",
       "categories": [
-        "Carbon"
+        "Y90 Carbon"
       ],
       "pdfFileName": "",
       "fullTextNote": "",
       "reviewStatus": "AI Draft",
       "fullTextStatus": "auto",
-      "primaryCategory": "Carbon",
+      "primaryCategory": "Y90 Carbon",
       "journalImpactFactor": null,
       "journalImpactFactorYear": ""
     },
@@ -7742,14 +7749,14 @@
       "abstract": "",
       "findings": "• The mean ± standard deviation T: N ratio was 3.03 ± 1.54 and 3.66 ± 2.79 in patients with and without stasis, respectively (P = NS).\n• Rates of partial response and stable disease were similar in the stasis (88.3%) and non-stasis (76.0%) groups (P = NS).\n• Whole-liver therapy reduced the incidence of stasis.",
       "categories": [
-        "Resin",
+        "Y90 Resin",
         "Complications"
       ],
       "pdfFileName": "",
       "fullTextNote": "",
       "reviewStatus": "AI Draft",
       "fullTextStatus": "auto",
-      "primaryCategory": "Resin",
+      "primaryCategory": "Y90 Resin",
       "journalImpactFactor": null,
       "journalImpactFactorYear": ""
     },
@@ -7770,7 +7777,7 @@
       "findings": "• At 6 months, the response rate was 6.3% (2/32) and the disease control rate was 34.4% (11/32).\n• Compared to the sorafenib group, the radioembolization group showed a superior response rate at 3 months (P = 0.01).\n• The median OS and TTP of the radioembolization group and the sorafenib group were not significantly different (13.8 months and 10.0 months, P = 0.23; and 6.0 months and 6.0 months, P = 0.08), respectively (Fig 2).\n• No differences in OS (P = 0.97) or TTP (P = 0.34) were observed (Fig 3), even after we applied IPW.\n• Few studies have reported that radioembolization can be delivered with positive outcomes in HCC patients with PVT, and those studies reported median OS ranging from 5.6 to 13.8 months [17, 23–26].",
       "categories": [
         "PVT",
-        "Resin",
+        "Y90 Resin",
         "Dosimetry",
         "HCC",
         "Safety"
@@ -8163,7 +8170,7 @@
       "abstract": "",
       "findings": "• Among 80 patients who were scheduled to receive same-day radioembolization, 4 were excluded because of a high estimated lung dose, leading to the rejection of the radioembolization procedure.\n• The remaining 76 patients (median tumor size, 8.3 cm) were treated with resin microspheres, using a median activity of 2.7 GBq.\n• The median time interval from the initiation of planning angiography to the completion of radioembolization was 215 minutes.\n• Among patients with hepatocellular carcinoma, the objective response rates by modified Response Evaluation Criteria in Solid Tumors were 87.7% (50/57) for same-day radioembolization and 89.2% (99/111) for multiday radioembolization (P =.776).\n• The overall incidences of Grade 3 or higher adverse events were 15.8% (12/76) for same-day radioembolization and 21.7% (26/120) for multiday radioembolization (P =.312).",
       "categories": [
-        "Resin",
+        "Y90 Resin",
         "Technical",
         "Mapping",
         "Dosimetry",
@@ -8174,7 +8181,7 @@
       "fullTextNote": "",
       "reviewStatus": "AI Draft",
       "fullTextStatus": "auto",
-      "primaryCategory": "Resin",
+      "primaryCategory": "Y90 Resin",
       "journalImpactFactor": 3.1,
       "journalImpactFactorYear": 2025
     },
@@ -8224,14 +8231,14 @@
       "abstract": "",
       "findings": "• The mean ± standard deviation T: N ratio was 3.03 ± 1.54 and 3.66 ± 2.79 in patients with and without stasis, respectively (P = NS).\n• Rates of partial response and stable disease were similar in the stasis (88.3%) and non-stasis (76.0%) groups (P = NS).\n• Whole-liver therapy reduced the incidence of stasis.",
       "categories": [
-        "Resin",
+        "Y90 Resin",
         "Safety"
       ],
       "pdfFileName": "2014 Piana Early arterial stasis during resin based y90 radioembolization incidence and preliminary outcomes",
       "fullTextNote": "",
       "reviewStatus": "AI Draft",
       "fullTextStatus": "auto",
-      "primaryCategory": "Resin",
+      "primaryCategory": "Y90 Resin",
       "journalImpactFactor": null,
       "journalImpactFactorYear": ""
     },
@@ -8251,7 +8258,7 @@
       "abstract": "",
       "findings": "• Mean tumor size was 8.6 cm (median size, 7.9 cm; interquartile range [IQR], 5.6-10.2 cm), and 68 patients (42.5%) had single nodular tumor.\n• Median mAD, pre-TAD, post-TAD, and vTAD were 178 Gy (IQR, 124-228 Gy), 375 Gy (IQR, 219-514 Gy), 427 Gy (IQR, 283-605 Gy), and 728 Gy (IQR, 417-1,105 Gy), respectively.\n• Multivariate analysis identified vTAD >597 Gy as the independent predictor of CR (P =.004).\n• A vTAD ≥600 Gy represents a practical and reliable threshold for predicting CR in resin-based TARE.",
       "categories": [
-        "Resin",
+        "Y90 Resin",
         "Lung Shunt",
         "Dosimetry",
         "HCC",
@@ -8261,7 +8268,7 @@
       "fullTextNote": "",
       "reviewStatus": "AI Draft",
       "fullTextStatus": "auto",
-      "primaryCategory": "Resin",
+      "primaryCategory": "Y90 Resin",
       "journalImpactFactor": 3.1,
       "journalImpactFactorYear": 2025
     },
@@ -8283,7 +8290,7 @@
       "categories": [
         "Dosimetry / TN Ratio",
         "Comparative",
-        "Resin",
+        "Y90 Resin",
         "Dosimetry",
         "Particle Number"
       ],
@@ -8369,7 +8376,7 @@
       "findings": "• The objective response rate was 71.9% by mRECIST and 50.0% by RECIST 1.1.\n• After a median follow-up of 12 months (IQR: 9–14.3), median progression-free survival was 10.5 months (95% CI: 7.4–13.6), and median overall survival was 17.0 months (95% CI: 11.5–22.5).\n• A baseline alpha-fetoprotein level ≥400 ng/mL was identified as an independent adverse prognostic factor for both progression-free survival (HR = 2.755, p = 0.033) and overall survival (HR = 4.189, p = 0.029).\n• Grade 3–4 treatment-related adverse events occurred in 43.8% of patients, with no treatment-related deaths.\n• In conclusion, this real-world study provides preliminary evidence that the triple-modality regimen combining TARE, targeted therapy, and immunotherapy is feasible and demonstrates encouraging antitumor activity in patients with uHCC, including those with high-risk features.",
       "categories": [
         "Immunotherapy",
-        "Resin",
+        "Y90 Resin",
         "Combination Therapy",
         "Dosimetry",
         "HCC",
@@ -11883,6 +11890,264 @@
       "fullTextStatus": "direct_pdf",
       "primaryCategory": "Immunotherapy",
       "journalImpactFactor": 6,
+      "journalImpactFactorYear": 2025
+    },
+    {
+      "id": 1794447033940,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39890640/",
+      "year": 2025,
+      "notes": "",
+      "pmcid": "",
+      "title": "Image-guided cryoablation for palliation of painful bone metastases: a systematic review and meta-analysis.",
+      "pdfUrl": "https://bostonscientific-my.sharepoint.com/:b:/g/personal/cindy_cheng_bsci_com/IQAODz2zrXVDRonpy2tjtdAJATWWscx9VSWVpJHRuGHGuNQ?e=DfXhzT",
+      "authors": "Torabi S, Ahmadzade M, Ghorani H, et al.",
+      "country": "USA",
+      "journal": "Skeletal Radiology",
+      "product": "cryoablation",
+      "results": "• A total of 844 articles were initially screened, resulting in 12 articles involving 309 patients included.\n• Pain assessments were conducted at various time points ranging from 1 day to 6 months after the cryoablation procedure.\n• Included studies reported significant improvements in pain scores based on the visual analog scale (VAS), the numeric rating scale (NRS) and brief pain inventory-short form (BPI-SF) following treatment at 1, 4, 8 and 12 weeks.\n• The most notable mean difference between pre- and post-procedure pain scores was observed at 12 weeks, with a standardized mean difference of -3.71 (95% confidence interval [CI]: -5.29 to -2.00; p < 0.001).",
+      "abstract": "OBJECTIVE: To assess the efficacy of cryoablation in controlling pain from metastatic bone lesions. MATERIALS AND METHODS: A systematic search of PubMed, Embase, Scopus, Cochrane library, and Web of Science was conducted from inception to April 2024, focusing on cryoablation for palliation of painful bone metastases. The inclusion criteria were as follows: studies involving patients over 18 years of age who were affected by bone metastases; bone metastases treated with stand-alone cryoablation; studies reporting patients' pain levels before and at least at one time point after cryoablation; and studies published in English. RESULTS: A total of 844 articles were initially screened, resulting in 12 articles involving 309 patients included. Pain assessments were conducted at various time points ranging from 1 day to 6 months after the cryoablation procedure. Included studies reported significant improvements in pain scores based on the visual analog scale (VAS), the numeric rating scale (NRS) and brief pain inventory-short form (BPI-SF) following treatment at 1, 4, 8 and 12 weeks. The most notable mean difference between pre- and post-procedure pain scores was observed at 12 weeks, with a standardized mean difference of -3.71 (95% confidence interval [CI]: -5.29 to -2.00; p < 0.001). Regarding pain relief outcomes, by the fourth week, the proportion of patients experiencing pain relief was 0.69 (95% CI: 0.62 to 0.75; p < 0.001). CONCLUSIONS: Cryoablation could be an effective method for palliation of painful bone metastases. Further studies are needed to compare its efficacy with other palliative methods and to define its role in cancer management.",
+      "findings": "• Cryoablation could be an effective method for palliation of painful bone metastases.\n• Further studies are needed to compare its efficacy with other palliative methods and to define its role in cancer management.\n• A total of 844 articles were initially screened, resulting in 12 articles involving 309 patients included.\n• Pain assessments were conducted at various time points ranging from 1 day to 6 months after the cryoablation procedure.",
+      "categories": [
+        "Indication / Bone & Soft Tissue",
+        "Evidence Type / Systematic Review & Meta-analysis",
+        "Clinical Topic / Efficacy",
+        "Technique / Cryoablation Protocol"
+      ],
+      "pdfFileName": "",
+      "fullTextNote": "",
+      "reviewStatus": "AI Draft",
+      "fullTextStatus": "paywall",
+      "primaryCategory": "Indication / Bone & Soft Tissue",
+      "journalImpactFactor": null,
+      "journalImpactFactorYear": ""
+    },
+    {
+      "id": 1794886896581,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42524660/",
+      "year": 2026,
+      "notes": "",
+      "pmcid": "PMC13412409",
+      "title": "Definition of Conversion Therapy and Neoadjuvant Therapy for Hepatocellular Carcinoma: A Consensus Guideline from the Japan Liver Cancer Association.",
+      "pdfUrl": "https://bostonscientific-my.sharepoint.com/:b:/g/personal/cindy_cheng_bsci_com/IQB18V5rB6bSQby3LrXblKi7AeBm1ETJW5w-EIhF_T1J138?e=xI6GZP",
+      "authors": "Ichida A, Tateishi R, Hatano E, et al.",
+      "country": "Japan",
+      "journal": "Liver Cancer",
+      "product": "tace-unspecified",
+      "results": "• With the advent of novel systemic therapies that provide high response rates, such as lenvatinib, atezolizumab-bevacizumab, durvalumab-tremelimumab, and nivolumab-ipilimumab, treatment strategies for patients with advanced hepatocellular carcinoma (HCC) have markedly evolved, and discussions on conversion therapy - which, broadly…\n• The working group comprised experts in hepatobiliary surgery, hepatology, and radiology, with a rapporteur responsible for drafting and revising the definitions.",
+      "abstract": "With the advent of novel systemic therapies that provide high response rates, such as lenvatinib, atezolizumab-bevacizumab, durvalumab-tremelimumab, and nivolumab-ipilimumab, treatment strategies for patients with advanced hepatocellular carcinoma (HCC) have markedly evolved, and discussions on conversion therapy - which, broadly speaking, combines these systemic therapies with locoregional modalities - have become commonplace. However, the term \"conversion therapy\" has not yet been clearly defined, making it difficult to compare treatment outcomes among studies. To address this issue, the Japan Liver Cancer Association established a consensus-based \"Working Group on the Definition of Conversion\" as an official project of the association. The working group comprised experts in hepatobiliary surgery, hepatology, and radiology, with a rapporteur responsible for drafting and revising the definitions. The group proposed standardized definitions for \"conversion surgery,\" \"neoadjuvant therapy,\" and \"ablation as conversion therapy,\" while recommending that transcatheter arterial chemoembolization should not be classified as conversion therapy due to its limited curative potential. The definitions also introduced two key concepts: functional conversion (based on the hepatic functional reserve) and oncological conversion (based on the tumor status). Adoption of these definitions is expected to facilitate appropriate evaluation of pretreatments and outcomes of conversion therapy. Ultimately, these efforts are expected to contribute to refining clinical decision-making, providing a common framework for guideline development and future clinical studies, and improving the outcomes of multidisciplinary treatments for advanced HCC; however, further validation is required.",
+      "findings": "• The group proposed standardized definitions for \"conversion surgery,\" \"neoadjuvant therapy,\" and \"ablation as conversion therapy,\" while recommending that transcatheter arterial chemoembolization should not be classified as conversion therapy due to its limited curative potential.\n• With the advent of novel systemic therapies that provide high response rates, such as lenvatinib, atezolizumab-bevacizumab, durvalumab-tremelimumab, and nivolumab-ipilimumab, treatment strategies for patients with advanced hepatocellular carcinoma (HCC) have markedly evolved, and discussions on conversion therapy - which, broadly…\n• The working group comprised experts in hepatobiliary surgery, hepatology, and radiology, with a rapporteur responsible for drafting and revising the definitions.",
+      "categories": [
+        "Indication / HCC",
+        "Evidence Type / Guideline & Consensus",
+        "Clinical Topic / Efficacy"
+      ],
+      "pdfFileName": "",
+      "fullTextNote": "",
+      "reviewStatus": "AI Draft",
+      "fullTextStatus": "free_pmc",
+      "primaryCategory": "Indication / HCC",
+      "journalImpactFactor": null,
+      "journalImpactFactorYear": ""
+    },
+    {
+      "id": 1795069493844,
+      "url": "https://www.mdpi.com/2072-6694/18/22/3598",
+      "year": 2026,
+      "notes": "",
+      "pmcid": "",
+      "title": "Phase II Single-Arm Study of Durvalumab and Bevacizumab Following Transarterial Radioembolisation in Unresectable Hepatocellular Carcinoma (EMERALD-Y90): Interim Safety Analysis with Contextualisation Using an External Comparator Arm",
+      "pdfUrl": "https://bostonscientific-my.sharepoint.com/:b:/g/personal/cindy_cheng_bsci_com/IQA04IvivF3YRauozxwZDkkzAUJlYK21w-CFR59-d8YA5Wk?e=RBzpYM",
+      "authors": "Renuka Iyer,   Laura Kulik,   Benjamin Spieler et al.",
+      "country": "USA",
+      "journal": "Cancers",
+      "product": "y90-na",
+      "results": "• One such study is the global, randomised, phase III EMERALD-1 trial, which found that the combination of an immuno- oncology (IO)-based systemic regimen and TACE improved progression-free survival (PFS) and objective response rate (ORR) versus TACE alone in participants with embolisation- eligible uHCC (median PFS 15.0 vs.\n• 8.2 months, HR 0.77, p = 0.032; ORR 44% vs.\n• Although TACE and TARE are both recommended for embolisation-eligible uHCC [ 6, 9 ], differences in re-treatment patterns, toxicity, dosimetry requirements, and treatment ef - fects on the tumour microenvironment limit extrapolation of outcomes between treatment modalities [ 10, 11 ].\n• Therefore, prospective evaluation of TARE combined with the same immunotherapy-based systemic regimen utilised in the EMERALD-1 study is of interest to determine whether the PFS and ORR benefits and safety observed in EMERALD-1 extend https://doi.org/10.3390/cancers18223598 Cancers 2026, 18, 3598 3 of 20 to individuals treated with TARE plus the same…",
+      "abstract": "",
+      "findings": "• One such study is the global, randomised, phase III EMERALD-1 trial, which found that the combination of an immuno- oncology (IO)-based systemic regimen and TACE improved progression-free survival (PFS) and objective response rate (ORR) versus TACE alone in participants with embolisation- eligible uHCC (median PFS 15.0 vs.\n• Therefore, prospective evaluation of TARE combined with the same immunotherapy-based systemic regimen utilised in the EMERALD-1 study is of interest to determine whether the PFS and ORR benefits and safety observed in EMERALD-1 extend https://doi.org/10.3390/cancers18223598 Cancers 2026, 18, 3598 3 of 20 to individuals treated with TARE plus the same…\n• The DOSISPHERE-01 study established that TARE with personalised dosimetry alone achieved a median PFS of 6.0 months and an ORR of 71% in advanced HCC [ 12 ].\n• Early clinical data support additional efficacy when TARE is combined with immunotherapy: in a phase I/IIA study of TARE followed by durvalumab in 24 participants with locally advanced uHCC, median time to progression was 15.2 months and ORR was 83.3% [ 13 ].\n• Durvalumab 1120 mg plus bevacizumab 15 mg/kg every 3 weeks was then initiated at least 14 day",
+      "categories": [
+        "Key Clinical Data / EMERALD-90",
+        "Immunotherapy",
+        "Comparative / TACE"
+      ],
+      "pdfFileName": "",
+      "fullTextNote": "",
+      "reviewStatus": "AI Draft",
+      "fullTextStatus": "auto",
+      "primaryCategory": "Key Clinical Data / EMERALD-90",
+      "journalImpactFactor": 4.8,
+      "journalImpactFactorYear": 2025
+    },
+    {
+      "id": 1796180633329,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38539509/",
+      "year": 2024,
+      "notes": "",
+      "pmcid": "PMC10968956",
+      "title": "Clinical and Oncological Outcomes Following Percutaneous Cryoablation vs. Partial Nephrectomy for Clinical T1 Renal Tumours: Systematic Review and Meta-Analysis.",
+      "pdfUrl": "https://bostonscientific-my.sharepoint.com/:b:/g/personal/cindy_cheng_bsci_com/IQAZekEmrP_lQZju2dM7W21YATBZcKMGvMEr5C1-lKID31c?e=5ht4zV",
+      "authors": "Nowak Ł, Janczak D, Łaszkiewicz J, et al.",
+      "country": "Italy",
+      "journal": "Cancers (Basel)",
+      "product": "cryoablation",
+      "results": "• Data for dichotomous and continuous variables were expressed as pooled odds ratios (ORs) and mean differences (MDs), both with 95% confidence intervals (CIs).\n• Effect measures for the local recurrence-free survival (LRFS), metastasis-free survival (MFS), cancer-specific survival (CSS) and overall survival (OS) were expressed as pooled hazard ratios with 95% CIs.\n• Compared with the PN group, patients undergoing PCA had significantly lower overall and major postoperative complication rates.\n• When analysing collective data for cT1 renal carcinoma, PCA was associated with worse LRFS compared with PN.",
+      "abstract": "Percutaneous cryoablation (PCA) can be an alternative to partial nephrectomy (PN) in selected patients with stage T1 renal tumours. Existing meta-analyses regarding ablative techniques compared both laparoscopic and PCA with PN. That is why we decided to perform a meta-analysis that focused solely on PCA. The aim of this study was to compare the complications and functional and oncological outcomes between PCA and PN. A systematic literature search was performed in January 2024. Data for dichotomous and continuous variables were expressed as pooled odds ratios (ORs) and mean differences (MDs), both with 95% confidence intervals (CIs). Effect measures for the local recurrence-free survival (LRFS), metastasis-free survival (MFS), cancer-specific survival (CSS) and overall survival (OS) were expressed as pooled hazard ratios with 95% CIs. Among 6487 patients included in the 14 selected papers, 1554 (23.9%) and 4924 (76.1%) underwent PCA and PN, respectively. Compared with the PN group, patients undergoing PCA had significantly lower overall and major postoperative complication rates. There was no difference in renal function between PCA and PN groups. When analysing collective data for cT1 renal carcinoma, PCA was associated with worse LRFS compared with PN. However, subgroup analysis revealed that in the case of PCA, LRFS was not decreased in patients with cT1a tumours. Moreover, patients undergoing robotic-assisted PN had improved LRFS compared with those undergoing PCA. No significant differences were observed between PCA and PN in terms of MFS and CSS. Finally, PCA was associated with worse OS than PN in both collective and subgroup analyses. In conclusion, PCA is associated with favourable postoperative complication rates relative to PN. Regarding LRFS, PCA is not worse than PN in cT1a tumours but has a substantially relevant disadvantage in cT1b tumours. Also, RAPN might be the only surgical modality that provides better LRFS than PCA. In cT1 tumours, PCA shows MFS and CSS comparable to PN. Lastly, PCA is associated with a shorter OS than PN.",
+      "findings": "• Compared with the PN group, patients undergoing PCA had significantly lower overall and major postoperative complication rates.\n• Moreover, patients undergoing robotic-assisted PN had improved LRFS compared with those undergoing PCA.\n• Data for dichotomous and continuous variables were expressed as pooled odds ratios (ORs) and mean differences (MDs), both with 95% confidence intervals (CIs).\n• Effect measures for the local recurrence-free survival (LRFS), metastasis-free survival (MFS), cancer-specific survival (CSS) and overall survival (OS) were expressed as pooled hazard ratios with 95% CIs.",
+      "categories": [
+        "Indication / Renal Tumor",
+        "Evidence Type / Systematic Review & Meta-analysis",
+        "Comparative",
+        "Clinical Topic / Efficacy",
+        "Technique / Cryoablation Protocol",
+        "Partial Nephrectomy"
+      ],
+      "pdfFileName": "",
+      "fullTextNote": "",
+      "reviewStatus": "AI Draft",
+      "fullTextStatus": "free_pmc",
+      "primaryCategory": "Indication / Renal Tumor",
+      "journalImpactFactor": null,
+      "journalImpactFactorYear": ""
+    },
+    {
+      "id": 1796181475068,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40754018/",
+      "year": 2025,
+      "notes": "",
+      "pmcid": "",
+      "title": "Long-term Outcomes of Partial Nephrectomy Versus Percutaneous Ablation for Renal Cell Carcinoma: A Propensity-Matched Analysis.",
+      "pdfUrl": "https://bostonscientific-my.sharepoint.com/:b:/g/personal/cindy_cheng_bsci_com/IQCHjWLs-uYTTJiNGOd6zhmsAS3ycwe52KibjTWKHp-60OU?e=epE26a",
+      "authors": "Stamper M, Collins J, Arellano RS, et al.",
+      "country": "USA",
+      "journal": "Urology",
+      "product": "cryoablation",
+      "results": "• A total of 9374 partial nephrectomy, 2169 cryoablation, and 1003 heat-based ablation patients were included.\n• After PSM, partial nephrectomy was associated with longer hospital stays (1.2 vs 0.4 days for cryoablation and 0.3 days for heat-based ablation; P<.01), increased intensive care unit admissions (4.0% vs 1.4% and 1.0%; P<.01), and higher blood transfusion rates (4.3% vs 1.4% and 0.9%; P<.01).\n• However, ablation was associated with increased reintervention rates at 10 years (cryoablation: 13.0%; heat-based ablation: 9.6%) compared to partial nephrectomy (1.3%; P<.01).\n• Ten-year survival rates were similar across groups (partial nephrectomy: 89.4%, cryoablation: 89.2%, heat-based ablation: 87.8%; P>.05).",
+      "abstract": "OBJECTIVE: To compare peri-procedural outcomes and long-term (10-year) survival, metastasis risk, and reintervention rates between partial nephrectomy versus image-guided ablation (cryoablation and heat-based ablation) for renal cell carcinoma (RCC). MATERIALS AND METHODS: This Institutional Review Board-approved, retrospective cohort study utilized TriNetX (TriNetX LLC, Cambridge, MA), a multi-institution database of deidentified electronic medical records. Adult patients with RCC who underwent partial nephrectomy, cryoablation, or heat-based thermal ablation 2004-2025 were identified. Propensity score matching (PSM) was used to balance cohorts for age, comorbidities, renal function, and BMI. Outcomes included post-procedural complications, hospital stay, need for additional renal interventions, survival, and treatment of metastatic disease. Statistical analyses included Kaplan-Meier survival curves and chi-square tests for categorical variables. RESULTS: A total of 9374 partial nephrectomy, 2169 cryoablation, and 1003 heat-based ablation patients were included. After PSM, partial nephrectomy was associated with longer hospital stays (1.2 vs 0.4 days for cryoablation and 0.3 days for heat-based ablation; P<.01), increased intensive care unit admissions (4.0% vs 1.4% and 1.0%; P<.01), and higher blood transfusion rates (4.3% vs 1.4% and 0.9%; P<.01). However, ablation was associated with increased reintervention rates at 10 years (cryoablation: 13.0%; heat-based ablation: 9.6%) compared to partial nephrectomy (1.3%; P<.01). Ten-year survival rates were similar across groups (partial nephrectomy: 89.4%, cryoablation: 89.2%, heat-based ablation: 87.8%; P>.05). CONCLUSION: Partial nephrectomy and percutaneous ablation demonstrate comparable 10-year survival and metastasis rates for RCC. Ablation confers lower procedural morbidity but higher reintervention rates. Findings support patient-specific treatment selection considering comorbidities and procedural risks.",
+      "findings": "• Partial nephrectomy and percutaneous ablation demonstrate comparable 10-year survival and metastasis rates for RCC.\n• Ablation confers lower procedural morbidity but higher reintervention rates.\n• A total of 9374 partial nephrectomy, 2169 cryoablation, and 1003 heat-based ablation patients were included.\n• After PSM, partial nephrectomy was associated with longer hospital stays (1.2 vs 0.4 days for cryoablation and 0.3 days for heat-based ablation; P<.01), increased intensive care unit admissions (4.0% vs 1.4% and 1.0%; P<.01), and higher blood transfusion rates (4.3% vs 1.4% and 0.9%; P<.01).",
+      "categories": [
+        "Indication / Renal Tumor",
+        "Evidence Type / Retrospective Study",
+        "Comparative",
+        "Clinical Topic / Efficacy",
+        "Technique / Cryoablation Protocol",
+        "Partial Nephrectomy"
+      ],
+      "pdfFileName": "",
+      "fullTextNote": "",
+      "reviewStatus": "AI Draft",
+      "fullTextStatus": "paywall",
+      "primaryCategory": "Indication / Renal Tumor",
+      "journalImpactFactor": null,
+      "journalImpactFactorYear": ""
+    },
+    {
+      "id": 1796181817254,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29049048/",
+      "year": 2018,
+      "notes": "",
+      "pmcid": "",
+      "title": "Urinary Excretion of Yttrium-90 after Radioembolization with Yttrium-90-Labeled Resin-based Microspheres.",
+      "pdfUrl": "https://bostonscientific-my.sharepoint.com/:b:/g/personal/cindy_cheng_bsci_com/IQCsNdqrfRoDTaSfEacbVxAaAXESFPCPxKoheG4v4YjAb-k?e=Zpk5bf",
+      "authors": "Grosser OS, Ruf J, Pethe A, et al.",
+      "country": "Germany",
+      "journal": "Health Physics",
+      "product": "y90-resin",
+      "results": "• In radioembolic therapy (RET) of hepatic malignancies using yttrium-90 (Y)-labeled resin microspheres, radiation protection is primarily concerned with avoiding contamination by radioactive spheres.\n• After RET with Y-labeled resin-based microspheres, urinary excretion of free Y was prospectively analyzed in 51 interventions (n = 45 patients) by sampling urine over 48 h (two 24-h intervals) consecutively.\n• The measured urinary concentration of Y, normalized to the administered microsphere activity, was a median of 58.5 kBq L GBq (range = 3.5-590.9 kBq L GBq) and 17.8 kBq L GBq (1.8-58.8 kBq L GBq) for the first and second 24-h periods after administration, respectively (p ≤ 0.0001, F = 28.4, result from ANOVA).\n• The total excreted activity significantly decreased (p ≤ 0.0001) from a median of 72.5 kBq in the first 24-h period to a median of 22.1 kBq in the second 24-h period.",
+      "abstract": "In radioembolic therapy (RET) of hepatic malignancies using yttrium-90 (Y)-labeled resin microspheres, radiation protection is primarily concerned with avoiding contamination by radioactive spheres. However, as Y is bound to the microsphere surface by a potentially reversible ion-exchange process, the aim of this study was to assess the extent of the potential excreted activity in urine. After RET with Y-labeled resin-based microspheres, urinary excretion of free Y was prospectively analyzed in 51 interventions (n = 45 patients) by sampling urine over 48 h (two 24-h intervals) consecutively. The measured urinary concentration of Y, normalized to the administered microsphere activity, was a median of 58.5 kBq L GBq (range = 3.5-590.9 kBq L GBq) and 17.8 kBq L GBq (1.8-58.8 kBq L GBq) for the first and second 24-h periods after administration, respectively (p ≤ 0.0001, F = 28.4, result from ANOVA). The total excreted activity significantly decreased (p ≤ 0.0001) from a median of 72.5 kBq in the first 24-h period to a median of 22.1 kBq in the second 24-h period. Urinary excretion of free Y after resin-based RET occurs for a longer period and at a higher activity excretion than previously published, which has to be considered when patients are either hospitalized or return home after RET. Existing approaches for patient hospitalization, especially in temporary radiation protection areas, justified by the previously reported lower excretion rate, should be re-evaluated, and as a consequence, the current product safety information and handling recommendations for Y-labeled resin-based microspheres may need to be revised.",
+      "findings": "• Urinary excretion of free Y after resin-based RET occurs for a longer period and at a higher activity excretion than previously published, which has to be considered when patients are either hospitalized or return home after RET.\n• Existing approaches for patient hospitalization, especially in temporary radiation protection areas, justified by the previously reported lower excretion rate, should be re-evaluated, and as a consequence, the current product safety information and handling recommendations for Y-labeled resin-based microspheres may need to be revised.\n• In radioembolic therapy (RET) of hepatic malignancies using yttrium-90 (Y)-labeled resin microspheres, radiation protection is primarily concerned with avoiding contamination by radioactive spheres.\n• After RET with Y-labeled resin-based microspheres, urinary excretion of free Y was prospectively analyzed in 51 interventions (n = 45 patients) by sampling urine over 48 h (two 24-h intervals) consecutively.",
+      "categories": [
+        "Safety / Y90 Leaching",
+        "Y90 Resin"
+      ],
+      "pdfFileName": "",
+      "fullTextNote": "",
+      "reviewStatus": "AI Draft",
+      "fullTextStatus": "paywall",
+      "primaryCategory": "Safety / Y90 Leaching",
+      "journalImpactFactor": null,
+      "journalImpactFactorYear": ""
+    },
+    {
+      "id": 1796182661540,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34767102/",
+      "year": 2021,
+      "notes": "",
+      "pmcid": "PMC8589932",
+      "title": "EANM dosimetry committee series on standard operational procedures: a unified methodology for (99m)Tc-MAA pre- and (90)Y peri-therapy dosimetry in liver radioembolization with (90)Y microspheres.",
+      "pdfUrl": "https://bostonscientific-my.sharepoint.com/:b:/g/personal/cindy_cheng_bsci_com/IQCPkONlDE-ER4A9Az3wf2RBAUPz_L2RZGDGhEpmn9R7QwE?e=U0BFMU",
+      "authors": "Chiesa C, Sjogreen-Gleisner K, Walrand S, et al.",
+      "country": "Europe",
+      "journal": "EJNMMI Physics",
+      "product": "y90-both",
+      "results": "• Foreword: In the loco-regional liver treatment with 90Y microspheres, there is increasing evidence of correlation between the absorbed doses delivered and biological effects in terms of local lesion response, treatment-related toxicity and overall survival [1–3].\n• The present document does not cover dose–effect relationships nor provide absorbed dose thresholds for toxicity and efficacy.\n• Aim of this guideline: In the loco-regional liver treatment with 90Y microspheres, there is increasing evidence of correlation between the absorbed doses delivered and biological effects in terms of local lesion response, treatment-related toxicity and overall survival [1–3].\n• Until a better predictor becomes available, the use of 99mTc-MAA for therapy optimization is however encouraged for two reasons: Correlations between the absorbed dose and average clinical outcome of a population (toxicity rate, response rate, progression-free survival (PFS), overall survival (OS)) were established in studies based on 99mTc-MAA dosimetry…",
+      "abstract": "",
+      "findings": "• Foreword: In the loco-regional liver treatment with 90Y microspheres, there is increasing evidence of correlation between the absorbed doses delivered and biological effects in terms of local lesion response, treatment-related toxicity and overall survival [1–3].\n• Aim of this guideline: In the loco-regional liver treatment with 90Y microspheres, there is increasing evidence of correlation between the absorbed doses delivered and biological effects in terms of local lesion response, treatment-related toxicity and overall survival [1–3].\n• Until a better predictor becomes available, the use of 99mTc-MAA for therapy optimization is however encouraged for two reasons: Correlations between the absorbed dose and average clinical outcome of a population (toxicity rate, response rate, progression-free survival (PFS), overall survival (OS)) were established in studies based on 99mTc-MAA dosimetry…\n• Correlations between the absorbed dose and average clinical outcome of a population (toxicity rate, response rate, progression-free survival (PFS), overall survival (OS)) were established in studies based on 99mTc-MAA dosimetry [1, 2, 4, 5].\n• Basic dosimetric calculation: mean absorbed dose:",
+      "categories": [
+        "Safety / Y90 Leaching",
+        "Evidence Type / Guideline & Consensus",
+        "Guidelines / EANM"
+      ],
+      "pdfFileName": "",
+      "fullTextNote": "",
+      "reviewStatus": "AI Draft",
+      "fullTextStatus": "free_pmc",
+      "primaryCategory": "Safety / Y90 Leaching",
+      "journalImpactFactor": 3.5,
+      "journalImpactFactorYear": 2025
+    },
+    {
+      "id": 1796182944774,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32130046/",
+      "year": 2020,
+      "notes": "",
+      "pmcid": "",
+      "title": "Renal and Intestinal Excretion of (90)Y and (166)Ho After Transarterial Radioembolization of Liver Tumors.",
+      "pdfUrl": "https://bostonscientific-my.sharepoint.com/:b:/g/personal/cindy_cheng_bsci_com/IQAWpssS3ThVTI8cT0rNeaABAaZWt5jYdBcr1FXp-ecmaxo?e=VoSnSK",
+      "authors": "Drescher R, Kühnel C, Seifert P, et al.",
+      "country": "Germany",
+      "journal": "American Journal of Roentgenology",
+      "product": "y90-both",
+      "results": "• The aim of this study was to evaluate the amount of free radioactivity in renal and intestinal excretions during the first 48 hours after transarterial radioembolization (TARE) procedures on the liver.\n• Urinary, intestinal, and biliary excretions of patients who underwent TARE with three different types of microspheres were collected during a postinterventional period of 48 hours (divided into two 24-hour intervals).\n• Twenty-four patients were evaluated, 10 treated with 90Y-glass, 10 with 90Y-resin, and four with 166Ho-poly-L-lactic acid (PLLA) microspheres.\n• The highest total excretion proportions of the injected activities were 0.011% for 90Y-glass, 0.119% for 90Y-resin, and 0.005% for 166Ho-PLLA microspheres.",
+      "abstract": "OBJECTIVE. The aim of this study was to evaluate the amount of free radioactivity in renal and intestinal excretions during the first 48 hours after transarterial radioembolization (TARE) procedures on the liver. SUBJECTS AND METHODS. Urinary, intestinal, and biliary excretions of patients who underwent TARE with three different types of microspheres were collected during a postinterventional period of 48 hours (divided into two 24-hour intervals). Radioactivity measurements were performed. The detected amounts of activity were correlated to clinical and procedural characteristics, times of excretion, and microsphere types. RESULTS. Twenty-four patients were evaluated, 10 treated with 90Y-glass, 10 with 90Y-resin, and four with 166Ho-poly-L-lactic acid (PLLA) microspheres. Activity excretion occurred in all cases. The highest total excretion proportions of the injected activities were 0.011% for 90Y-glass, 0.119% for 90Y-resin, and 0.005% for 166Ho-PLLA microspheres. Intestinal excretion was markedly less than renal excretion (p < 0.001). Excretion after TARE with 90Y-resin was statistically significantly higher than with 90Y-glass or 166Ho-PLLA micro-spheres (p = 0.002). For each microsphere type, the excreted activity was independent of the activity of the injected microspheres. CONCLUSION. Renal and intestinal excretion of radioactivity after TARE is low but not negligible. The radiation risk for individuals interacting with patients can be minimized if contact with urine and bile is avoided, particularly during the first 24 hours after the procedure.",
+      "findings": "• Excretion after TARE with 90Y-resin was statistically significantly higher than with 90Y-glass or 166Ho-PLLA micro-spheres (p = 0.002).\n• The radiation risk for individuals interacting with patients can be minimized if contact with urine and bile is avoided, particularly during the first 24 hours after the procedure.\n• The aim of this study was to evaluate the amount of free radioactivity in renal and intestinal excretions during the first 48 hours after transarterial radioembolization (TARE) procedures on the liver.\n• Urinary, intestinal, and biliary excretions of patients who underwent TARE with three different types of microspheres were collected during a postinterventional period of 48 hours (divided into two 24-hour intervals).",
+      "categories": [
+        "Safety / Y90 Leaching"
+      ],
+      "pdfFileName": "",
+      "fullTextNote": "",
+      "reviewStatus": "AI Draft",
+      "fullTextStatus": "paywall",
+      "primaryCategory": "Safety / Y90 Leaching",
+      "journalImpactFactor": null,
+      "journalImpactFactorYear": ""
+    },
+    {
+      "id": 1796266644794,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42966350/",
+      "year": 2026,
+      "notes": "",
+      "pmcid": "",
+      "title": "A comparative study of effectiveness and safety of percutaneous cryoablation and microwave ablation of renal cell carcinoma.",
+      "pdfUrl": "",
+      "authors": "Villalobos A, Xing M, Mohnasky M, et al.",
+      "country": "USA",
+      "journal": "Journal of Vascular and Interventional Radiology",
+      "product": "cryoablation",
+      "results": "• 277 patients were included (214 CRA; 63 MWA).\n• Compared to MWA, CRA was associated with more probes (2.0 (1.0-3.0) vs 1.0 (1.0-2.0) probes; p < 0.0001) and longer procedural time (90 vs 67 min; p = 0.001).\n• CRA was associated with utilization in tumors closer to collecting system (4.0 mm vs 6.0 mm; p = 0.04), a higher any-size hematoma incidence (28% vs 13%; p = 0.01), and incidence of inadvertent critical structure involvement (9% vs 2%; p = 0.02).\n• There was no difference in laboratory adverse events at 12-months (54% vs 44%, p = 0.1), Clavien-Dindo Class ≥1 complications (26% vs 16%; p = 0.09), complete response (90% vs 89%; p = 0.9), and overall-survival (3 vs 1.9 yrs.; p = 0.1).",
+      "abstract": "PURPOSE: To evaluate differences in technical aspects, safety, and efficacy between percutaneous cryoablation (CRA) and microwave ablation (MWA) for cT1a renal cell carcinoma (RCC). METHODS: From 2013 to 2021, patients with cT1a RCC treated with CRA or MWA were retrospectively included. Baseline characteristics, peri- and post-procedural variables, complications, adverse events, and overall-survival were evaluated. RESULTS: 277 patients were included (214 CRA; 63 MWA). Compared to MWA, CRA was associated with more probes (2.0 (1.0-3.0) vs 1.0 (1.0-2.0) probes; p < 0.0001) and longer procedural time (90 vs 67 min; p = 0.001). CRA was associated with utilization in tumors closer to collecting system (4.0 mm vs 6.0 mm; p = 0.04), a higher any-size hematoma incidence (28% vs 13%; p = 0.01), and incidence of inadvertent critical structure involvement (9% vs 2%; p = 0.02). There was no difference in laboratory adverse events at 12-months (54% vs 44%, p = 0.1), Clavien-Dindo Class ≥1 complications (26% vs 16%; p = 0.09), complete response (90% vs 89%; p = 0.9), and overall-survival (3 vs 1.9 yrs.; p = 0.1). Neither modality was associated with a change in renal function at 12-months. CONCLUSION: For patients undergoing thermal ablation for cT1a RCC, CRA and MWA ablation have similar efficacy. MWA was associated with fewer probes and shorter procedure time. A lower incidence of any-size hematoma was observed with MWA; however, sample size and operator preference for CRA for slightly more centrally located lesions confound this observation and limit it as descriptive and hypothesis generating. Neither modality differed in complete response rates, overall-survival, nor reduction in renal function.",
+      "findings": "• For patients undergoing thermal ablation for cT1a RCC, CRA and MWA ablation have similar efficacy.\n• MWA was associated with fewer probes and shorter procedure time.\n• 277 patients were included (214 CRA; 63 MWA).\n• Compared to MWA, CRA was associated with more probes (2.0 (1.0-3.0) vs 1.0 (1.0-2.0) probes; p < 0.0001) and longer procedural time (90 vs 67 min; p = 0.001).",
+      "categories": [
+        "Indication / Renal Tumor",
+        "Evidence Type / Retrospective Study",
+        "Comparative",
+        "Clinical Topic / Efficacy",
+        "Technique / Cryoablation Protocol"
+      ],
+      "pdfFileName": "",
+      "fullTextNote": "",
+      "reviewStatus": "AI Draft",
+      "fullTextStatus": "paywall",
+      "primaryCategory": "Indication / Renal Tumor",
+      "journalImpactFactor": 3.1,
       "journalImpactFactorYear": 2025
     }
   ],
