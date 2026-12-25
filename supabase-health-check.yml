@@ -1,0 +1,25 @@
+name: IOE Supabase Daily Health Check
+on:
+  schedule:
+    - cron: '17 1 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  health-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify existing database revision
+        env:
+          SUPABASE_URL: https://xplxcvjtarriohflvynk.supabase.co
+          SUPABASE_PUBLISHABLE_KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          : "${SUPABASE_PUBLISHABLE_KEY:?Configure repository secret first}"
+          curl --fail --silent --show-error --max-time 30 --retry 2 \
+            "${SUPABASE_URL}/rest/v1/ioe_document?id=eq.1&select=revision" \
+            -H "apikey: ${SUPABASE_PUBLISHABLE_KEY}" \
+            | jq -e 'type == "array" and length == 1 and (.[0].revision != null)' >/dev/null
+          echo 'IOE database revision check passed.'
